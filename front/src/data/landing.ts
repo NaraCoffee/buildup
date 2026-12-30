@@ -52,7 +52,8 @@ export const previewStats: PreviewStat[] = [
   { label: '많이 쓴 태그', value: '#산책' },
 ]
 
-const filled: Partial<Record<number, Pastel>> = {
+// 기록한 날 → 색 (나머지 날은 빈 칸)
+const filled: Record<number, Pastel> = {
   2: 'purple', 4: 'orange', 5: 'mint',
   9: 'pink', 10: 'blue', 12: 'peach', 13: 'purple',
   16: 'orange', 18: 'mint', 19: 'pink',

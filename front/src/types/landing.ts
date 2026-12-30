@@ -10,12 +10,12 @@ export interface Feature {
   icon: LucideIcon
   title: string
   desc: string
-  memo: string
+  memo: string // 손글씨 메모
   tape: Pastel
 }
 
 export interface Step {
-  no: string
+  no: string // '01'
   icon: LucideIcon
   title: string
   desc: string
@@ -24,7 +24,7 @@ export interface Step {
 export interface PreviewStat {
   label: string
   value: string
-  memo?: string
+  memo?: string // 있을 때만 손글씨로 표시
 }
 
 export interface PreviewDay {
